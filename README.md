@@ -56,8 +56,8 @@ IQR & z-score anomaly detection on transaction amounts
 
 Task 5: Visualization
 6-panel EDA dashboard: transaction distribution, account type balances, risk score distribution, regional volume, credit rating vs. balance, transaction type share
-![creditvsdebit](creditvsdebit.png)
-![creditvsdebit](creditvsdebit.png)
+![EDA_Dashboard.png](eda_dashboard.png)
+![TOP_VS_BOTTOM_ACC](image.png)
 
 Task 6: Hypothesis Testing
 Welch's t-test: do high-volume accounts have higher average balances than low-volume accounts?
