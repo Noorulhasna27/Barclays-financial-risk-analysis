@@ -39,6 +39,8 @@ Result: 0 missing values, 0 invalid dates after cleaning
 Task 2: Descriptive Transactional Analysis
 2.1 Monthly & yearly credit/debit/net-volume summaries
 2.2 Credit vs. debit trend visualization over time
+![creditvsdebit](creditvsdebit.png)
+
 2.3 Top/bottom performing accounts by net inflow
 2.4 Dormant account flagging (60-day inactivity rubric) → 166 of 193 accounts (86%) showed at least one dormancy gap
 
@@ -54,6 +56,8 @@ IQR & z-score anomaly detection on transaction amounts
 
 Task 5: Visualization
 6-panel EDA dashboard: transaction distribution, account type balances, risk score distribution, regional volume, credit rating vs. balance, transaction type share
+![creditvsdebit](creditvsdebit.png)
+![creditvsdebit](creditvsdebit.png)
 
 Task 6: Hypothesis Testing
 Welch's t-test: do high-volume accounts have higher average balances than low-volume accounts?
